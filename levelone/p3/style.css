@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#nav{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+#nav ul{
+    display: flex;
+    gap: 15%;
+    align-items: center;
+    list-style: none;
+    font-size: 20px;
+    font-weight: 400;
+}
+#nav h2,h3{
+    font-size: 20px;
+    font-weight: 400;
+}
+#intro{
+    width:100%;
+    padding: 150px 150px;
+}
+#intro h3{
+    font-size: 30px;
+    font-weight: 300;
+}
+#intro h2{
+    font-size: 160px;
+    font-weight: 100;
+    letter-spacing: -8px;
+    line-height: 160px;
+}
+#case{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+#case-left{
+    width: 70%;
+    margin-left: 120px;
+}
+#case-left h4{
+    font-size: 25px;
+    font-weight: 400;
+
+}
+#case-right {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 120px;
+}
+#line{
+    width:80%;
+    height: 2px;
+    background-color: black;
+}
+#case-right h4{
+    font-size: 20px;
+    font-weight: 400;
+    padding:0px 40px;
+}
+#work{
+    width: 100%;
+    display: flex;
+    padding: 150px;
+}
+.main-work{
+    width: 50%;
+}
+
+.main-work:nth-child(2){
+    padding-left: 40px;
+    width: 50%;
+}
+.work-img{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(174, 171, 171);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.work-img:nth-child(1){
+    background-image: url('https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBhGlGHKQxBzF20JArmdoSd5NScBBsH2155P0qYF8FHUaDvY48');
+}
+.work-img:nth-child(2){
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xyhYZhoCOg12K_cMZTbnIS8Ko8MOwOiEdf6dQ7PTNfmownbj');  
+}
+.work-info{
+    display: flex;
+    justify-content: space-between;
+}
+.work-info i{
+    padding: 8px 25px;
+    border: 2px solid black;
+    border-radius: 40px;
+    font-size: 30px;
+}
+.work-info i:hover{
+    color:#fff;
+    background-color: black;
+}
+.work-info1 h2{
+    color:rgb(46, 46, 46);
+    font-weight: 600;
+    
+}
+.work-info1 h3{
+    color:rgb(46, 46, 46);
+    font-weight: 400; 
+}

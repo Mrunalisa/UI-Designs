@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100%;
+    height: 100%;
+}
+.main{
+    width: 100%;
+    height: 100%;
+}
+#hero{
+    width: 99%;
+    height: 720px;
+    background-image: url(background.jpg);
+    background-size: cover;
+    margin: 10px;
+    border-radius: 30px;
+    /* background-position: center; */
+}
+#navbar{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#nav{
+    display: flex;
+    border: 1px solid snow;
+    border-radius: 30px;
+    padding: 10px 20px;
+}
+#nav .material-symbols-outlined{
+    color: white;
+    font-size: 25px;
+    margin-right: 15px;
+    padding: 5px;
+}
+#nav .material-symbols-outlined:hover{
+    color: #f1f1f1;
+    background-color: rgb(100, 99, 99);
+    border-radius: 50%;
+    
+}
+#icon .material-symbols-outlined{
+    color: white;
+    font-size: 40px;
+    font-weight: 100;
+    opacity: 70%;
+}
+#auth{
+    display: flex;
+    justify-content:space-around;
+    width: 15%;
+    align-items: center;
+    border: 1px solid snow;
+    border-radius: 30px;
+
+}
+#auth a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#auth a:hover{
+    color: black;
+    background-color: rgb(239, 236, 236);
+    border: 1px solid rgb(241, 239, 239);
+    border-radius: 30px;    
+}
+
+#hero-title{
+    position: absolute;
+    top: 30%;
+    left: 25%;
+    transform: translate(50% 50%);
+}
+
+#hero-title h1{
+    color: white;
+    font-size: 80px;
+    font-weight: 300;
+    text-align: center;
+    width: 750px;
+}
+#hero-title button{
+    border: 1px solid rgb(49, 112, 230);
+    background-color: rgb(49, 112, 230);
+    border-radius: 30px;
+    padding: 10px 26px;
+    font-size:25px;
+    color: aliceblue;
+    margin-left: 75%;
+}
+#hero-list{
+    position: absolute;
+    top:80%;
+    left:60%;
+    width: 500px;
+    color: #f1f1f1;
+}
+#hero-music img{
+    position: absolute;
+    top: 55%;
+    left: 24%;
+    width: 230px;
+    height: 130px;
+    border-radius: 10px;
+}
+#hero-yoga1 img{
+    position: absolute;
+    top: 60%;
+    left: 86%;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+#hero-yoga2 img{
+    position: absolute;
+    top: 62%;
+    left: 36%;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+}
+
+#hero-note{
+    background-color:rgb(245, 224, 224);
+    width: 240px;
+    height: 110px;
+    border-radius: 10px;
+    padding: 20px 30px 20px 20px;
+    position: absolute;
+    opacity: 40%;
+    left: 13%;
+    top: 73%;   
+    
+}
+#note{
+    position: absolute;
+    width: 240px;
+    height: 110px;
+    opacity: 40%;
+    left: 13%;
+    top: 73%; 
+    padding: 20px 30px 20px 20px;
+}
+#note h5{
+    font-size: 16px;
+    padding: 10px;
+    color: white;
+    font-weight: 900;
+    
+} 
+#note p{
+    font-size: 16px;
+    padding: 0px 10px;
+    color: white;
+} 
+#note-cubic{
+    position: absolute;
+    top: 71%;
+    left:12%;
+
+}
+#note-cubic .material-symbols-outlined{
+    color: #f1f1f1;
+    background-color: rgb(67, 108, 218);
+    padding: 7px;
+    border-radius: 50%;
+}
+#hero-arrow .material-symbols-outlined{
+    position: absolute;
+    left: 13%;
+    top: 22%;
+    font-size: 80px;
+    color: white;
+}
+#details{
+    width: 100%;
+    display: flex;
+}
+#info{
+    width: 80%;
+    padding: 60px;
+}
+#info h2{
+    font-size: 50px;
+    font-weight: 400;
+    width:600px;
+}
+#info p{
+    width:300px;
+    padding: 10px;
+}
+#bottom{
+    display: flex;
+    margin-top: 30px;
+}
+#info-img{
+    width: 30%;
+
+    padding: 100px 80px 30px 100px;
+}
+#info-img img{
+width: 60%;
+border-radius: 50%;
+}
+
+
+
+

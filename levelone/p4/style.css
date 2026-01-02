@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #000;
+    color: aliceblue;
+    
+     
+}
+html,body{
+    width: 100%;
+    height: 100%; 
+} 
+nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+    position: fixed;
+    z-index: 1;
+}
+nav #brand{
+    display: flex;
+}
+nav #brand h3{
+    padding-left: 10px;
+    font-size: 1.5;
+    font-weight: 500;
+}
+#brand i{
+    background-image: linear-gradient(to left,#000,#fff);
+    border-radius: 60px;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    
+}
+nav ul li{
+    opacity: 0.5;
+    padding: 0px 10px;
+}
+nav #connect{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1em;  
+}
+#connect h3{
+    padding: 0px 30px;
+    font-weight: 100;
+}
+#connect i{
+    padding: 0px;
+    font-weight: 200;
+}
+ #intro{
+    width: 100%;
+    padding: 150px 170px;
+}
+#main #intro h3{
+    opacity: 0.7;
+    font-size: 1.5em;
+    font-weight: 100;
+    padding-bottom: 15px;
+}
+#intro h2{
+    font-size: 5em;
+    line-height: 100px;
+}
+#info{
+    width: 100%;
+    padding: 0px 170px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 80px;
+}
+#info #mouse-scroll{
+    display: flex;
+    font-size: 1.5em;
+    padding:0px;
+    justify-content: space-between;
+    align-items: center;
+}
+#info #mouse-scroll i,#social-icon i{
+    padding:10px;
+    background-color: #818181;
+    border-radius: 60px;
+    color:aliceblue; 
+}
+#social-icon{
+    display: flex;
+    list-style: none;
+    gap:10%;
+}
+#mouse-scroll h3{
+    font-weight: 100;
+    padding-left: 20px;
+}
+nav ul li:hover{
+    opacity: unset;
+}
+
+
+
+
